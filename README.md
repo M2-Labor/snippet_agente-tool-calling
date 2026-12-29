@@ -1,6 +1,7 @@
 # agente-tool-calling
 
 [![CI](https://github.com/M2-Labor/snippet_agente-tool-calling/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_agente-tool-calling/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-9%20passed-brightgreen)
 
 Agente LLM com **tool-calling**: o modelo decide chamar uma ferramenta, o loop
 executa, devolve o resultado ao modelo e continua até a resposta final.
