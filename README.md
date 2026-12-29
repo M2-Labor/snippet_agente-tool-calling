@@ -6,6 +6,13 @@ Agente LLM com **tool-calling**: o modelo decide chamar uma ferramenta, o loop
 executa, devolve o resultado ao modelo e continua até a resposta final.
 Demonstra o requisito "conhecimento de agentes de IA".
 
+## Em 30 segundos
+
+- **Problema:** um LLM isolado não consulta dados nem executa ações reais.
+- **Decisão:** loop de agente com ferramentas registradas + schema, allowlist, limite de passos e erro tratado como texto (não derruba o loop).
+- **Prova:** 9 testes offline com LLM roteirizado cobrindo executor, loop, args inválidos e limite de passos.
+- **Limitação:** demo usa LLM roteirizado; conectar OpenRouter/OpenAI só troca o cliente. Sem streaming.
+
 ## Como rodar
 
 ```bash
